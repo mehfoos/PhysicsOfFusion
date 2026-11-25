@@ -6,52 +6,60 @@ Description: Stylesheet for formatting the page
 
 /* Static fonts */
 @font-face {
-    font-family: "Averia Serif Libre";
+    font-family: "Alegreya";
     font-style: normal;
     font-weight: normal;
-    src: url("/fonts/AveriaSerifLibre-Regular.ttf") format("truetype");
+    size-adjust: 102%; /* Even out Alegreya's slightly smaller letters */
+    src: url("/fonts/Alegreya-Regular.woff2") format("woff2");
 }
 @font-face {
-    font-family: "Averia Serif Libre";
+    font-family: "Alegreya";
     font-style: normal;
     font-weight: bold;
-    src: url("/fonts/AveriaSerifLibre-Bold.ttf") format("truetype");
+    size-adjust: 102%;
+    src: url("/fonts/Alegreya-Bold.woff2") format("woff2");
 }
 @font-face {
-    font-family: "Averia Serif Libre";
+    font-family: "Alegreya";
     font-style: italic;
     font-weight: normal;
-    src: url("/fonts/AveriaSerifLibre-Italic.ttf") format("truetype");
+    size-adjust: 102%;
+    src: url("/fonts/Alegreya-Italic.woff2") format("woff2");
 }
 @font-face {
-    font-family: "Averia Serif Libre";
+    font-family: "Alegreya";
     font-style: italic;
     font-weight: bold;
-    src: url("/fonts/AveriaSerifLibre-BoldItalic.ttf") format("truetype");
+    size-adjust: 102%;
+    src: url("/fonts/Alegreya-BoldItalic.woff2") format("woff2");
 }
 @font-face {
-    font-family: "Averia Sans Libre";
+    font-family: "Alegreya Sans";
     font-style: normal;
     font-weight: normal;
-    src: url("/fonts/AveriaSansLibre-Regular.ttf") format("truetype");
+    size-adjust: 104%; /* Even out Alegreya's slightly smaller letters */
+    src: url("/fonts/AlegreyaSans-Regular.woff2") format("woff2");
 }
 @font-face {
-    font-family: "Averia Sans Libre";
+    font-family: "Alegreya Sans";
     font-style: normal;
     font-weight: bold;
-    src: url("/fonts/AveriaSansLibre-Bold.ttf") format("truetype");
+    size-adjust: 104%;
+    src: url("/fonts/AlegreyaSans-Bold.woff2") format("woff2");
 }
 @font-face {
-    font-family: "Averia Sans Libre";
+    font-family: "Alegreya Sans";
     font-style: italic;
     font-weight: normal;
-    src: url("/fonts/AveriaSansLibre-Italic.ttf") format("truetype");
+    size-adjust: 104%;
+    src: url("/fonts/AlegreyaSans-Italic.woff2") format("woff2");
 }
 @font-face {
-    font-family: "Averia Sans Libre";
+    font-family: "Alegreya Sans";
     font-style: italic;
     font-weight: bold;
-    src: url("/fonts/AveriaSansLibre-BoldItalic.ttf") format("truetype");
+    size-adjust: 104%;
+    src: url("/fonts/AlegreyaSans-BoldItalic.woff2") format("woff2");
 }
 /* */
 
@@ -60,7 +68,7 @@ html {
     font-size: 100%; /* User font size */
     line-height: 1.5rem; /* relative line spacing */
     box-sizing: border-box; /* To make width height include padding and border*/
-    font-family: 'Averia Serif Libre', Times, serif; /* Global font */
+    font-family: 'Alegreya', Times, serif; /* Global font */
     height: 100%; /* Reference height for other objects */
 }
 
@@ -69,13 +77,13 @@ body {
 }
 
 h1 {
-    font-family: 'Averia Serif Libre', Times, serif; /* Choose Serif version of font */
+    font-family: 'Alegreya', Times, serif; /* Choose Serif version of font */
 }
 h2 {
-    font-family: 'Averia Serif Libre', Times, serif; /* Choose Serif version of font */
+    font-family: 'Alegreya', Times, serif; /* Choose Serif version of font */
 }
 h3 {
-    font-family: 'Averia Serif Libre', Times, serif; /* Choose Serif version of font */
+    font-family: 'Alegreya', Times, serif; /* Choose Serif version of font */
 }
 
 img {
@@ -142,7 +150,7 @@ details p,
     text-decoration: none; /* Remove underline for link */
     color: navy; 
     font-weight:bold; /* Make it bold */
-    font-family: 'Averia Serif Libre', Times, serif; 
+    font-family: 'Alegreya', Times, serif; 
     border-bottom:  1px solid transparent;
     transition: all ease 0.5s
 }
@@ -201,7 +209,17 @@ details p,
 
 /* Subjective content */
 .opinion {
-    font-family: 'Averia Sans Libre', Arial, sans-serif; /* Choose Sans Serif version of font */
+    font-family: 'Alegreya Sans', Arial, sans-serif; /* Choose Sans Serif version of font */
+    border-left: 3px solid #9a5a1f; /* Thin brown mark */
+    padding-left: 0.5rem;
+}
+.opinion .opinion { /* Avoid a second mark inside a marked block */
+    border-left: none;
+    padding-left: 0;
+}
+ul.opinion,
+ol.opinion {
+    padding-left: 2.5rem; /* Keep room for list markers */
 }
 
 /* Logo Style */
@@ -243,7 +261,7 @@ details p,
     text-decoration: none; /* Remove underline for link */
     color: navy; /* Set to black colour */
     font-weight:bold; /* Make it bold */
-    font-family: 'Averia Serif Libre', Times, serif; 
+    font-family: 'Alegreya', Times, serif; 
     border-bottom:  1px solid transparent;
     padding: 0.1rem;
     transition: all ease 0.5s
